@@ -1,0 +1,14 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/5ZMdYGl5)
+# Prova di laboratorio 26 giugno 2026 Ingegneria del Software CdL Informatica UniBA
+
+1.	Abbozza il modello di dominio corrispondente all'acquisto di biglietti per eventi con **[TicketOne](https://www.ticketone.it/)**. Naviga il sito durante la prova: il modello deve includere **attributi con i nomi reali** che compaiono nelle pagine di ricerca e di dettaglio evento.
+
+2.	Abbozza un diagramma delle classi a prospettiva software per modellare la struttura corrispondente alla user story: *come utente voglio selezionare il settore e i posti disponibili per un evento di mia scelta per valutare se procedere all'acquisto*.
+
+3.	Scrivi casi di test pytest, usando come criteri la suddivisione in classi di equivalenza e l'analisi dei valori limite, per la funzione di libreria **[isqrt(n)](https://docs.python.org/3/library/math.html#math.isqrt)** di radice quadrata intera. Ogni caso di test deve avere un nome significativo legato al criterio di selezione utilizzato. Se ritenuto utile, aggiungere un commento per spiegare con maggior dettaglio.
+
+Nello svolgimento, segui il GitHub Flow in modo che il docente possa revisionare il risultato tramite una sola Pull Request. Effettua **almeno un commit per ciascun task**, con messaggi che descrivono il lavoro svolto: la cronologia dei commit fa parte della valutazione.
+
+Ricorda di configurare git con le informazioni personali.
+
+Tempo di consegna: **60 minuti**
